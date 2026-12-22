@@ -1,6 +1,6 @@
 # Two of Us
 
-Marriage readiness, kundali match (Ashtakoot Guna Milan, out of 36) and an estimated marriage window for two people, in **English and नेपाली**. Node.js + Express + SQLite, vanilla-JS frontend, real ephemeris math via `astronomy-engine`.
+Marriage readiness, kundali match (Ashtakoot Guna Milan, out of 36) and an estimated marriage window for two people, in **English and नेपाली**. Node.js + Express + SQLite (hosted on Turso when deployed), vanilla-JS frontend, real ephemeris math via `astronomy-engine`.
 
 ## Quick start (Node 18+)
 ```bash
@@ -25,6 +25,9 @@ Kundali matching and Jupiter timing are traditions; studies have not found that 
 
 ## Production notes
 Set `NODE_ENV=production` behind HTTPS and a strong `SESSION_SECRET` (the server refuses to start otherwise). Back up the `data/` folder.
+
+## Deploy to Vercel
+Set `SESSION_SECRET` (24+ characters) in the project, add the Turso integration from the Storage tab (it provides `TURSO_DATABASE_URL` and `TURSO_AUTH_TOKEN`), then run `npx vercel --prod`. Tables are created on the first request.
 
 ## Layout
 `src/astro.js` calculations · `src/readiness.js` questionnaire scoring · `src/server.js` API, auth, database · `public/` UI

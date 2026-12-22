@@ -2,11 +2,15 @@
   "name": "two-of-us",
   "version": "1.0.0",
   "private": true,
-  "scripts": { "start": "node src/server.js", "dev": "node --watch src/server.js", "test": "node src/selftest.js" },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node src/selftest.js"
+  },
   "dependencies": {
+    "@libsql/client": "^0.18.0",
     "astronomy-engine": "^2.1.19",
     "bcryptjs": "^2.4.3",
-    "better-sqlite3": "^11.5.0",
     "cookie-parser": "^1.4.7",
     "dotenv": "^16.4.5",
     "express": "^4.21.0",

@@ -1,0 +1,10 @@
+.env
+data
+/app.js
+/index.html
+public/server.js
+public/.assetsignore
+src/worker.js
+wrangler.jsonc
+migrations
+scripts
