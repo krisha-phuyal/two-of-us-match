@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Two of Us</title>
+<meta name="description" content="Marriage readiness, kundali match and a likely marriage window for two people, in English and Nepali.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=DM+Sans:wght@400;500;700&family=Noto+Sans+Devanagari:wght@400;700&family=Noto+Serif+Devanagari:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf6f1;--ink:#241b3a;--mute:#6d6482;--card:#fff;--line:#e9dfd6;--a:#e0607e;--b:#3b3a8f;--gold:#b9812b;--ok:#2f8a5b;--warn:#c4492f;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#17122a;--ink:#f6eee8;--mute:#a79fbd;--card:#221b3b;--line:#35294f;--a:#f27c98;--b:#8d8cf0;--gold:#e8c27a;--ok:#6fd3a2;--warn:#ff8f78;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(900px 500px at 50% -10%,color-mix(in srgb,var(--a) 14%,transparent),transparent),var(--bg);color:var(--ink);font:400 16px/1.6 'DM Sans','Noto Sans Devanagari',system-ui,sans-serif;min-height:100vh;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+h1,h2,h3{font-family:'Fraunces','Noto Serif Devanagari',Georgia,serif;font-weight:700;line-height:1.2;margin:0 0 .5em}
+h1{font-size:clamp(2.8rem,11vw,4rem);line-height:1.05}h2{font-size:1.7rem}h3{font-size:1.15rem;margin:1.2em 0 .5em}
+p{margin:0 0 .8rem}a{color:var(--b)}@media (prefers-color-scheme:dark){a{color:var(--gold)}}
+nav{display:flex;gap:1rem;align-items:center;flex-wrap:wrap;max-width:660px;margin:0 auto;padding:.9rem 20px}
+nav a{text-decoration:none;font-weight:500;color:var(--ink)}nav .logo{font:700 1.35rem Fraunces,'Noto Serif Devanagari',serif;margin-right:.4rem}nav .sp{flex:1}
+.lg{width:auto;margin:0;padding:.3rem .8rem;border-radius:99px;font:inherit;font-size:.9rem;border:1.5px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}.lg.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+main{max-width:660px;margin:0 auto;padding:.5rem 20px 70px}
+.lead{font-size:1.15rem;color:var(--mute);margin:1rem 0 1.6rem}.mute{color:var(--mute)}.sm{font-size:.88rem}.fine{font-size:.85rem;color:var(--mute);border-top:1px solid var(--line);padding-top:14px;margin-top:24px}
+.btn{display:inline-block;font:inherit;font-weight:700;cursor:pointer;text-decoration:none;text-align:center;background:var(--ink);color:var(--bg);border:1.5px solid var(--ink);border-radius:12px;padding:.8rem 1.3rem;margin:0 .5rem .6rem 0}
+.btn.alt{background:transparent;color:var(--ink)}.btn.sm{padding:.4rem .9rem;font-size:.9rem;margin:0}.btn.dis{opacity:.5}.btn.danger{background:var(--warn);border-color:var(--warn);color:#fff}.btn:disabled{opacity:.5}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--b);outline-offset:2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 18px 14px;margin:0 0 14px}.card.gold{border-color:var(--gold)}.card h3:first-child{margin-top:.9rem}
+.item{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:14px 18px}
+label{display:block;font-weight:700;margin:14px 0 6px}
+input{font:inherit;padding:12px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.row,.two{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}.two{margin:0 0 14px}@media(max-width:520px){.row,.two{grid-template-columns:1fr}}
+.err{color:var(--warn);min-height:1.4em;margin:.6rem 0}
+.opt{display:block;width:100%;text-align:left;font:inherit;color:var(--ink);cursor:pointer;background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:13px 16px;margin-bottom:9px;transition:border-color .15s}.opt:hover{border-color:var(--a)}.opt.big{padding:16px 18px}
+.ghost{display:block;width:100%;text-align:center;font:inherit;cursor:pointer;background:transparent;border:1.5px dashed var(--line);color:var(--mute);border-radius:12px;padding:12px;margin:10px 0}
+.who{display:inline-block;font-weight:700;padding:3px 12px;border-radius:99px;color:#fff;background:var(--a);margin-bottom:12px;font-size:.9rem}
+.bar{height:5px;background:var(--line);border-radius:9px;margin:6px 0 24px;overflow:hidden}.bar i{display:block;height:100%;background:var(--a);transition:width .4s}
+.rs{text-align:center}.rs b{font:700 2rem/1.3 Fraunces,'Noto Serif Devanagari',serif;display:block;color:var(--gold)}.codeb{letter-spacing:.25em;font-size:2.4rem!important;margin:.3rem 0}
+.venn{width:100%;height:auto;display:block}.venn circle{mix-blend-mode:multiply}@media (prefers-color-scheme:dark){.venn circle{mix-blend-mode:screen}}
+.big{font-family:Fraunces,serif;font-size:3.4rem;font-weight:700;text-align:center;line-height:1}.cap{text-align:center;color:var(--mute);margin:.4rem 0 1.6rem}
+.bar2{margin:0 0 1.1rem}.bar2>div:first-child{display:flex;justify-content:space-between;gap:.6rem;font-weight:700}.lv{font-weight:500;color:var(--mute);white-space:nowrap}
+.track{height:12px;background:var(--line);border-radius:9px;margin:.35rem 0;overflow:hidden}.track i{display:block;height:100%;width:0;border-radius:9px;transition:width 1.6s cubic-bezier(.3,.9,.3,1) .5s}
+.wheel{width:100%;max-width:340px;display:block;margin:0 auto;color:var(--ink)}
+.k{display:flex;gap:.7rem;align-items:baseline;padding:.55rem 0;border-top:1px solid var(--line)}.k:first-child{border:0}.k i{width:10px;height:10px;border-radius:50%;flex:none}.k b{min-width:7.5em}.k span{flex:1;color:var(--mute);font-size:.9rem}.k em{font-style:normal;font-weight:700;white-space:nowrap}
+ul{margin:.4rem 0 0;padding-left:20px}li{margin-bottom:6px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<nav id="nav"></nav>
+<main id="app"></main>
+<script src="app.js"></script>
+</body>
+</html>
